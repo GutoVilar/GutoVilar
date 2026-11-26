@@ -1,11 +1,11 @@
 <!-- O banner inteiro é clicável: leva direto ao portfólio -->
-<a href="https://gutovilar.github.io/" target="_blank">
+<a href="https://gutovilar.github.io/meu-portif-lio/" target="_blank">
   <img src="./assets/banner.svg" alt="Gustavo Vilar - clique para abrir o portfólio" width="100%">
 </a>
 
 <p align="center">
-  <a href="https://gutovilar.github.io/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/gustavo-vilar"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://gutovilar.github.io/meu-portif-lio/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/gustavo-vilar-6250b4251"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gustavosiqueira884@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
   <a href="https://wa.me/5521967576556"><img src="https://img.shields.io/badge/WHATSAPP-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
